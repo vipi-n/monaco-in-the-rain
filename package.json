@@ -1,0 +1,20 @@
+{
+  "name": "monaco-in-the-rain",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5177 --strictPort --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4178 --strictPort --host 127.0.0.1"
+  },
+  "dependencies": {
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.172.0",
+    "playwright": "^1.50.1",
+    "typescript": "^5.7.3",
+    "vite": "^6.4.6"
+  }
+}

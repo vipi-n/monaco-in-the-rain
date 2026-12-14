@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#app,
+#viewport-frame {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #04070d;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#viewport-frame {
+  position: relative;
+}
+
+#scene-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#mini-progress-track {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.08);
+  pointer-events: none;
+  z-index: 10;
+}
+
+#mini-progress-fill {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #ff2a2a, #ff9922);
+  will-change: width;
+}
